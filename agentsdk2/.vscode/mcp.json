@@ -1,0 +1,10 @@
+{
+    "servers": {
+        "weather-server": {
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/weather_server.py"
+            ]
+        }
+    }
+}
