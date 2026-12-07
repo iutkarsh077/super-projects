@@ -31,7 +31,7 @@ class StructuredJudgeLLMoutput(BaseModel):
     reasoning: str = Field(description="Reasoning for the score")
 
 
-llm = ChatOpenAI(model_name="gpt-5.4-mini", temperature=0.7, max_tokens=5000)
+llm = ChatOpenAI(model_name="gpt-5.5-2026-04-23", temperature=0.7, max_tokens=5000)
 
 judge_llm = ChatOpenAI(model_name="gpt-5.4-mini", temperature=0, max_tokens=10000)
 
